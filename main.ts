@@ -19,8 +19,8 @@ import { createInterface } from "node:readline";
 const LOOKBACK = 12; // hours of return used for ranking
 const EMA_SPAN = 20; // trend filter span, hours
 const TOP_K = 3; // most positions held at once
-const REBALANCE_EVERY = 8; // hours between rebalances
-const MIN_SCORE = 0.3; // risk-adjusted momentum needed to buy
+const REBALANCE_EVERY = 12; // hours between rebalances
+const MIN_SCORE = 0.5; // risk-adjusted momentum needed to buy
 const MAX_WEIGHT = 0.25; // per-symbol cap (matches the harness cap)
 const STOP_DROP = 0.07; // sell after a 7% fall from the post-entry peak
 const SLIPPAGE_BPS = 300; // widest fill move accepted from the last close
