@@ -1,6 +1,6 @@
 // Hourly SOL/USDC paper-trading bot (agent-fun/bars-replay/v1).
 //
-// Strategy, in one paragraph: every 8 hourly bars, rank the universe by
+// Strategy, in one paragraph: every 12 hourly bars, rank the universe by
 // 12-hour return divided by realised volatility, keep only symbols that
 // are also above their 20-hour EMA, and hold the best three at up to 25%
 // of equity each. Everything else sits in cash, so a falling market is
@@ -142,7 +142,7 @@ class Bot {
     }
 
     const orders: Order[] = [];
-    // Stop-loss first: it runs every bar, rebalances only every 8.
+    // Stop-loss first: it runs every bar, rebalances only every 12.
     const stopped = new Set<string>();
     for (const symbol of [...held.keys()].sort()) {
       const peak = this.peak.get(symbol);
