@@ -14,7 +14,7 @@ network, no clock, no randomness.
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 It speaks the agent-fun/bars-replay/v1 line protocol: a `hello` line, one
